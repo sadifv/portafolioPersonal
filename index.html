@@ -3,9 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Portafolio</title>
+    <!-- Íconos-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="header">
+        <span class="logo"><i class="fas fa-cube"></i> dev<span class="highlight">.io</span></span>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menú">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+            <ul class="nav-list" id="navList">
+                <li><a href="#acerca">Acerca</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Sección Acerca de mí -->
+
+        <section id="acerca">
+            <h2 class="section-title"><i class="fas fa-user-astronaut"></i> Acerca de mí</h2>
+            <figure class="about-grid">
+                <figcaption class="about-text">
+                    <h3>Sadi Flores</h3>
+                    <strong class="tagline">Desarrollador front-end y creativo</strong>
+                    <p>
+                        Me gusta construir experiencias web interactivas con diseño limpio y código semántico. Además, me encanta transformar ideas en interfaces funcionales y atractivas. Actualmente explorando el ecosistema JS y el diseño de sistemas.
+                    </p>
+                </figcaption>
+                <span class="about-avatar"><i class="fas fa-code"></i></span>
+            </figure>
+
+        </section>
+
+        <!-- Sección Habilidades -->
+
+        <section id="habilidades">
+            <h2 class="section-title"><i class="fas fa-chart-simple"></i> Habilidades</h2>
+            <ul class="skills-container" id="skillsContainer">
+                <li class="skill-item">
+                    <span class="skill-info"><span>HTML5</span><span>90%</span></span>
+                    <span class="skill-bar-bg"><span class="skill-bar-fill" data-width="90"></span></span>
+                </li>
+                <li class="skill-item">
+                    <span class="skill-info"><span>CSS3</span><span>85%</span></span>
+                    <span class="skill-bar-bg"><span class="skill-bar-fill" data-width="85"></span></span>
+                </li>
+                <li class="skill-item">
+                    <span class="skill-info"><span>JavaScript</span><span>80%</span></span>
+                    <span class="skill-bar-bg"><span class="skill-bar-fill" data-width="80"></span></span>
+                </li>
+                <li class="skill-item">
+                    <span class="skill-info"><span>Responsive Design</span><span>95%</span></span>
+                    <span class="skill-bar-bg"><span class="skill-bar-fill" data-width="95"></span></span>
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Sección Proyectos -->
+
+        <section id="proyectos">
+            <h2></h2>
+            <ul>
+                <li>
+                    <i></i>
+                    <h3></h3>
+                    <p></p>
+                    <span></span>
+                </li>
+                <li>
+
+                </li>
+                <li>
+
+                </li>
+                <li>
+
+                </li>
+            </ul>
+        </section>
+
+        <!-- Sección Contacto -->
+
+        <section id="contacto">
+
+        </section>
+
+    </main>
+
+    <footer>
+
+    </footer>
+
 </body>
 </html>
