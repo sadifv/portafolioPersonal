@@ -76,22 +76,31 @@
         <!-- Sección Proyectos -->
 
         <section id="proyectos">
-            <h2></h2>
-            <ul>
-                <li>
-                    <i></i>
-                    <h3></h3>
-                    <p></p>
-                    <span></span>
+            <h2 class="section-title"><i class="fas fa-rocket"></i> Proyectos</h2>
+            <ul class="projects-grid">
+                <li class="project-card">
+                    <i class="fas fa-cloud-sun"></i>
+                    <h3>Clima Vivo</h3>
+                    <p>App del clima con geolocalización y gráficos dinámicos.</p>
+                    <span class="project-tag">React · API</span>
                 </li>
-                <li>
-
+                <li class="project-card">
+                    <i class="fas fa-store"></i>
+                    <h3>EcoMarket</h3>
+                    <p>E-commerce sostenible con carrito inteligente y filtros.</p>
+                    <span class="project-tag">Next.js · Tailwind</span>
                 </li>
-                <li>
-
+                <li class="project-card">
+                    <i class="fas fa-pen-fancy"></i>
+                    <h3>Blog Canvas</h3>
+                    <p>Plataforma de microblogging con editor en tiempo real.</p>
+                    <span class="project-tag">Vue · Firebase</span>
                 </li>
-                <li>
-
+                <li class="project-card">
+                    <i class="fas fa-music"></i>
+                    <h3>Melodify</h3>
+                    <p>Reproductor de música con listas colaborativas.</p>
+                    <span class="project-tag">JS · Web Audio</span>
                 </li>
             </ul>
         </section>
@@ -99,14 +108,47 @@
         <!-- Sección Contacto -->
 
         <section id="contacto">
-
+            <h2 class="section-title"><i class="fas fa-paper-plane"></i> Contacto</h2>
+            <form class="contact-form" id="contactForm" novalidate>
+                <p class="form-row">
+                    <label class="form-group">
+                        <span><i class="far fa-user"></i> Nombre</span>
+                        <input type="text" id="name" placeholder="Tu nombre" required />
+                        <span class="validation-msg" id="nameError"></span>
+                    </label>
+                    <label class="form-group">
+                        <span><i class="far fa-envelope"></i> Email</span>
+                        <input type="email" id="email" placeholder="tú@email.com" required />
+                        <span class="validation-msg" id="emailError"></span>
+                    </label>
+                </p>
+                <label class="form-group">
+                    <span><i class="far fa-comment"></i> Mensaje</span>
+                    <textarea id="message" placeholder="Escribe tu mensaje..." required></textarea>
+                    <span class="validation-msg" id="messageError"></span>
+                </label>
+                <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Enviar</button>
+                <span id="formSuccess" style="display:block; margin-top:1rem; font-weight:500;"></span>
+            </form>
+            <aside class="contact-info">
+                <p><i class="fas fa-phone-alt" style="color:var(--color-primary);"></i> +593 963 976 623</p>
+                <p><i class="fas fa-map-pin" style="color:var(--color-primary);"></i> Guayaquil, EC</p>
+                <p><i class="fas fa-clock" style="color:var(--color-primary);"></i> Disponible</p>
+            </aside>
         </section>
-
     </main>
 
-    <footer>
+    <!-- Footer -->
 
+    <footer class="footer">
+        <span>© 2026 · Sadi Flores · <i class="fas fa-headphones" style="color:#1a5bb1;"></i></span>
+        <span class="footer-socials">
+            <a href="https://github.com/sadifv"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </span>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
