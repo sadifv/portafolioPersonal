@@ -1,7 +1,7 @@
 :root {
   --color-bg: #f8f9fe;
   --color-surface: #ffffff;
-  --color-primary: #4f46e5;
+  --color-primary: #c49a40;
   --color-primary-light: #818cf8;
   --color-text: #1e1b4b;
   --color-text-muted: #4b4b6b;
@@ -28,7 +28,8 @@ body {
   margin: 0 auto;
 }
 
-/* ===== HEADER / NAV ===== */
+/*  Header / Nav */
+
 .header {
   background: var(--color-surface);
   border-radius: 40px;
@@ -84,7 +85,8 @@ body {
 }
 .hamburger:hover { background: var(--color-bg); }
 
-/* ===== SECCIONES ===== */
+/* Secciones */
+
 section {
   background: var(--color-surface);
   border-radius: var(--radius-card);
@@ -105,7 +107,8 @@ section {
 }
 .section-title i { color: var(--color-primary); font-size: 1.6rem; }
 
-/* ===== ACERCA DE ===== */
+/* Acerca de */
+
 .about-grid {
   display: flex;
   flex-wrap: wrap;
@@ -145,7 +148,8 @@ section {
   box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
 }
 
-/* ===== HABILIDADES ===== */
+/* Habilidades */
+
 .skills-container {
   display: flex;
   flex-direction: column;
@@ -179,7 +183,8 @@ section {
   transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ===== PROYECTOS ===== */
+/* Proyectos */
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -228,7 +233,8 @@ section {
   letter-spacing: 0.3px;
 }
 
-/* ===== CONTACTO ===== */
+/* Contacto */
+
 #contacto {
   display: flex;
   flex-wrap: wrap;
@@ -312,7 +318,8 @@ section {
 }
 .contact-info p { margin-bottom: 0.6rem; }
 
-/* ===== FOOTER ===== */
+/* Footer */
+
 .footer {
   background: var(--color-surface);
   border-radius: 40px;
@@ -337,7 +344,8 @@ section {
   transform: translateY(-2px);
 }
 
-/* ===== RESPONSIVE ===== */
+/* Responsive */
+
 @media (max-width: 720px) {
   body { padding: 1rem; }
   .header { padding: 0.75rem 1.5rem; border-radius: 30px; }

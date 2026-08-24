@@ -1,7 +1,8 @@
 (function() {
   'use strict';
 
-  // ---------- MENÚ HAMBURGUESA ----------
+  //  Menù Hamburguesa
+
   const hamburgerBtn = document.getElementById('hamburgerBtn');
   const navList = document.getElementById('navList');
 
@@ -18,6 +19,7 @@
     });
 
     // Cerrar menú al hacer clic en un enlace
+
     navList.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         navList.classList.remove('open');
@@ -27,9 +29,9 @@
     });
   }
 
-  // ---------- BARRAS DE PROGRESO ANIMADAS (CORREGIDO) ----------
+  //  Barras de Progreso Animadas
+
   const skillFills = document.querySelectorAll('.skill-bar-fill');
-  // CORREGIDO: el ID en tu HTML es 'habilidades', no 'skills'
   const skillsSection = document.getElementById('habilidades');
 
   function resetBars() {
@@ -51,6 +53,7 @@
   }
 
   // Si hay IntersectionObserver disponible
+
   if (skillsSection && 'IntersectionObserver' in window) {
     // Resetear barras antes de observar
     resetBars();
@@ -74,12 +77,14 @@
   }
 
   // Si la sección ya está visible al cargar la página
+
   if (skillsSection && skillsSection.getBoundingClientRect().top < window.innerHeight) {
     resetBars();
     setTimeout(animateBars, 200);
   }
 
-  // ---------- VALIDACIÓN FORMULARIO ----------
+  // Validación Formulario
+
   const form = document.getElementById('contactForm');
   const nameInput = document.getElementById('name');
   const emailInput = document.getElementById('email');
@@ -149,7 +154,8 @@
     });
   }
 
-  // ---------- INTERACCIÓN CARDS PROYECTOS ----------
+  //  Interacción Cards Proyectos
+
   document.querySelectorAll('.project-card').forEach(card => {
     card.addEventListener('click', function() {
       this.style.backgroundColor = 'rgba(79,70,229,0.05)';
